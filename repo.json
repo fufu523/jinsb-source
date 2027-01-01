@@ -15,13 +15,13 @@
   {
    "id": "com.fufu523.wcfixglassinputicon",
    "name": "微信输入栏玻璃图标修复",
-   "version": "1.0",
-   "author": "弗洛洛洛",
-   "description": "修复微信输入栏玻璃容器里动态图标不更新的问题。",
+   "version": "1.1",
+   "author": "huami1314 原作，JS 重写",
+   "description": "修复微信液态玻璃界面下切后台再回来，输入栏语音、表情、加号图标看不见（原作在微信 8.0.81 测试）。",
    "section": "Apps",
    "app": "com.tencent.xin",
-   "file": "packages/com.fufu523.wcfixglassinputicon-1.0.json",
-   "sha256": "49984138a5102cc7052ce7925f665ff5537c56825e2389f23a7e09e22312f70d"
+   "file": "packages/com.fufu523.wcfixglassinputicon-1.1.json",
+   "sha256": "6ebff1bd677c0e689dd072aeb9923d01439b29f1338ea47fd6947b9a85273624"
   }
  ]
 }
