@@ -11,6 +11,17 @@
    "section": "Home Screen",
    "file": "packages/com.fufu523.labelopacity-1.0.json",
    "sha256": "08488e82477a11ad5b417f170f7467e3ac326fced6b5bbeb98ea62e8983b9f11"
+  },
+  {
+   "id": "com.fufu523.wcfixglassinputicon",
+   "name": "微信输入栏玻璃图标修复",
+   "version": "1.0",
+   "author": "弗洛洛洛",
+   "description": "修复微信输入栏玻璃容器里动态图标不更新的问题。",
+   "section": "Apps",
+   "app": "com.tencent.xin",
+   "file": "packages/com.fufu523.wcfixglassinputicon-1.0.json",
+   "sha256": "49984138a5102cc7052ce7925f665ff5537c56825e2389f23a7e09e22312f70d"
   }
  ]
 }
