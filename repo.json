@@ -1,0 +1,16 @@
+{
+ "name": "弗洛洛洛源",
+ "description": "弗洛洛洛的 jinsb 插件源",
+ "packages": [
+  {
+   "id": "com.fufu523.labelopacity",
+   "name": "图标名字透明度",
+   "version": "1.0",
+   "author": "弗洛洛洛",
+   "description": "调节桌面图标名字的透明度，0 为完全隐藏。",
+   "section": "Home Screen",
+   "file": "packages/com.fufu523.labelopacity-1.0.json",
+   "sha256": "08488e82477a11ad5b417f170f7467e3ac326fced6b5bbeb98ea62e8983b9f11"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "id": "com.fufu523.labelopacity",
+ "name": "图标名字透明度",
+ "version": "1.0",
+ "author": "弗洛洛洛",
+ "description": "调节桌面图标名字的透明度，0 为完全隐藏。",
+ "section": "Home Screen",
+ "prefs": [
+  {
+   "key": "opacity",
+   "title": "名字透明度 (%)",
+   "kind": "slider",
+   "default": 100,
+   "min": 0,
+   "max": 100,
+   "step": 5
+  },
+  {
+   "kind": "note",
+   "title": "改完重新注入生效。"
+  }
+ ],
+ "script": "// 图标名字透明度\nlet on = true;\nonSwitch(v => { on = v; });\nhook(\"SBIconView\", \"setIconLabelAlpha:\", (self, orig, alpha) => {\n  orig(on ? alpha * Number(pref(\"opacity\")) / 100 : alpha);\n});\nlog(\"LabelOpacity loaded\");\n"
+}
